@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import type { Task } from './types';
 import { storage } from './lib/storage';
 import { Timeline } from './components/Timeline';
@@ -664,6 +665,7 @@ function App() {
           )}
         </AnimatePresence>
       </main>
+      <Analytics />
     </div>
   );
 }
